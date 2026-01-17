@@ -88,9 +88,16 @@ graph TD
     I
     end
     
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style J fill:#bbf,stroke:#333,stroke-width:2px
-    style I fill:#ff9,stroke:#333,stroke-width:4px
+    %% Styling
+    classDef base fill:#fff,stroke:#333,stroke-width:1px;
+    classDef highlight fill:#E1F5FE,stroke:#0277BD,stroke-width:2px;
+    classDef ai fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px;
+    classDef input fill:#FFF3E0,stroke:#EF6C00,stroke-width:2px;
+    
+    class A,F input;
+    class I ai;
+    class J highlight;
+    class G,D,E base;
 ```
 
 ### The "Secret Sauce"
